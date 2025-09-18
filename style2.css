@@ -1,0 +1,19 @@
+/* Universal selector */
+* {
+  font-family: Arial, sans-serif;
+}
+
+/* Type selector */
+h1 {
+  color: red;
+}
+
+/* Class selector */
+.highlight {
+  background-color: yellow;
+}
+
+/* ID selector */
+#special {
+  font-size: 24px;
+}
